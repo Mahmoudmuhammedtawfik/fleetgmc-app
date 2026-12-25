@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fleet GMC | إدارة حركة وأسطول المقاولات</title>
 <meta name="description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير.">
 <meta name="keywords" content="إدارة الأسطول, حركة السيارات, صيانة السيارات, تقارير الأسطول, Fleet GMC">
@@ -540,7 +540,79 @@
 		<meta property="og:description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير.">
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="Fleet GMC | إدارة حركة وأسطول المقاولات">
-		<meta name="twitter:description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير."><link rel="canonical" href="https://fleetgmc-4lr5m23r.manus.space/fleet.html" /><link rel="manifest" href="/__manus/pwa/manifest.webmanifest" crossorigin="use-credentials" /></head>
+		<meta name="twitter:description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير."><link rel="manifest" href="/manifest.webmanifest"><style id="fleet-responsive-enhancements">
+/* Responsive enhancements for the Fleet GMC page. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.seo-page-heading { left: 0; right: auto; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.layout, .main, .page, .card, .table-card, .content-grid > *, .charts-row > * { min-width: 0; }
+.table-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; -webkit-overflow-scrolling: touch; }
+.chart-wrap { min-width: 0; }
+.filter-bar, .section-head, .table-head, .group-tabs { min-width: 0; }
+.fleet-menu-backdrop, .fleet-menu-close { display: none; }
+
+@media (max-width: 1200px) {
+  .content-grid { grid-template-columns: minmax(0, 1fr); }
+  .charts-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1024px) {
+  .layout { min-height: 100vh; min-height: 100dvh; }
+  .main { width: 100%; padding: 20px max(16px, env(safe-area-inset-right)) 80px max(16px, env(safe-area-inset-left)); }
+  .sidebar {
+    position: fixed; top: max(8px, env(safe-area-inset-top));
+    right: max(8px, env(safe-area-inset-right)); margin: 0;
+    width: min(290px, calc(100vw - 24px)); height: calc(100vh - 16px);
+    height: calc(100dvh - max(8px, env(safe-area-inset-top)) - max(8px, env(safe-area-inset-bottom)));
+    transform: translateX(calc(100% + 24px)); transition: transform .22s ease;
+    z-index: 50; visibility: hidden;
+  }
+  .sidebar.open { transform: translateX(0); visibility: visible; }
+  .sidebar-head, .sidebar-foot { flex-shrink: 0; }
+  .sidebar-head { position: relative; }
+  .sidebar .nav { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  .menu-toggle { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: 0 0 44px; }
+  .fleet-menu-backdrop:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 49; background: rgba(0,0,0,.42); }
+  .fleet-menu-close { display: grid; place-items: center; position: absolute; top: 8px; left: 8px; width: 40px; height: 40px; border: 0; border-radius: 10px; color: var(--text); background: transparent; font-size: 23px; cursor: pointer; }
+  body.fleet-menu-open { overflow: hidden; }
+  body.fleet-menu-open .gmc-assistant-launcher,
+  body.fleet-menu-open .gmc-assistant-window { visibility: hidden; }
+  .topbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .topbar h2 { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  .topbar > div:last-child { flex-wrap: wrap; }
+  .crud-modal { max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); }
+}
+
+@media (max-width: 700px) {
+  .main { padding-top: 14px; }
+  .home-grid, .stats-grid { grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr)); gap: 10px; }
+  .charts-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .card, .table-card, .module-card { padding: 15px; }
+  .welcome-strip, .hero { padding: 18px; }
+  .hero { flex-wrap: wrap; }
+  .filter-bar { gap: 10px; padding: 12px; }
+  .filter-bar .f-field { flex: 1 1 145px; min-width: 0; }
+  .filter-bar input, .filter-bar select, .crud-field input, .crud-field select, .crud-field textarea { max-width: 100%; }
+  input, select, textarea { font-size: 16px !important; }
+  .crud-modal-overlay { padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom)); }
+  .crud-modal { padding: 18px; }
+  .crud-modal-actions { flex-wrap: wrap; }
+  .gmc-assistant-window { right: max(12px, env(safe-area-inset-right)); bottom: max(76px, calc(env(safe-area-inset-bottom) + 66px)); width: calc(100vw - 24px); max-width: 420px; height: min(640px, calc(100vh - 96px)); height: min(640px, calc(100dvh - 96px)); }
+  .gmc-assistant-messages { min-height: 0; overscroll-behavior: contain; }
+  .gmc-assistant-launcher { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); }
+}
+
+@media (pointer: coarse) {
+  button, .nav-item, .module-card, .group-tabs button { touch-action: manipulation; }
+  .nav-item, .filter-bar button, .crud-modal-actions button { min-height: 44px; }
+  .nav-item:hover, .module-card:hover, .stat-card:hover { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+</style>
+</head>
 <body>
 <h1 class="seo-page-heading">نظام Fleet GMC لإدارة حركة وأسطول المقاولات</h1>
 
@@ -3140,11 +3212,7 @@ const gmcMic = document.getElementById('gmc-assistant-mic');
 if(gmcSpeech){ const recognition = new gmcSpeech(); recognition.lang='ar-EG'; recognition.interimResults=false; recognition.onstart=()=>gmcMic.classList.add('recording'); recognition.onend=()=>gmcMic.classList.remove('recording'); recognition.onresult=e=>{gmcAssistantInput.value=e.results[0][0].transcript; gmcAssistantInput.dispatchEvent(new Event('input'));}; gmcMic.addEventListener('click',()=>recognition.start()); } else { gmcMic.disabled=true; gmcMic.title='التحدث الصوتي غير مدعوم في هذا المتصفح'; }
 
 </script>
-<script
-			defer
-			data-domain="manus.space"
-			src="https://plausible.io/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"
-		></script>
+
 		<script>
 			window.plausible =
 				window.plausible ||
@@ -3156,5 +3224,48 @@ if(gmcSpeech){ const recognition = new gmcSpeech(); recognition.lang='ar-EG'; re
     			domain: window.location.host
   			}
 			})
-		</script><script defer nonce="5606f2da-ba45-4262-ab12-6be433b595a6" src="https://manus-analytics.com/script.js" data-website-id="d7544d2a-5ffc-49ac-ae79-63787b1f7be2"></script></body>
+		</script><script id="fleet-responsive-behavior">
+(() => {
+  const sidebar = document.getElementById('sidebar');
+  const toggle = document.getElementById('menuToggle');
+  const layout = document.querySelector('.layout');
+  if (!sidebar || !toggle || !layout) return;
+  const compact = window.matchMedia('(max-width: 1024px)');
+  const backdrop = document.createElement('div');
+  backdrop.className = 'fleet-menu-backdrop';
+  backdrop.hidden = true;
+  layout.insertBefore(backdrop, layout.firstChild);
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.className = 'fleet-menu-close';
+  close.setAttribute('aria-label', 'إغلاق القائمة');
+  close.textContent = '×';
+  (sidebar.querySelector('.sidebar-head') || sidebar).appendChild(close);
+  toggle.setAttribute('aria-label', 'فتح القائمة');
+  toggle.setAttribute('aria-controls', 'sidebar');
+  function sync() {
+    const open = compact.matches && sidebar.classList.contains('open');
+    backdrop.hidden = !open;
+    document.body.classList.toggle('fleet-menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    sidebar.inert = compact.matches && !open;
+    if (open) close.focus({ preventScroll: true });
+  }
+  function shut() {
+    sidebar.classList.remove('open');
+    sync();
+    if (compact.matches) toggle.focus({ preventScroll: true });
+  }
+  backdrop.addEventListener('click', shut);
+  close.addEventListener('click', shut);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && compact.matches && sidebar.classList.contains('open')) shut();
+  });
+  new MutationObserver(sync).observe(sidebar, { attributes: true, attributeFilter: ['class'] });
+  compact.addEventListener('change', () => { sidebar.classList.remove('open'); sync(); });
+  sync();
+})();
+
+</script>
+</body>
 </html>

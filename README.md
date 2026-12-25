@@ -1,7 +1,39 @@
 # Fleet GMC
 
-The published Fleet GMC page is stored in `fleet.html`. Open it directly in a browser or use `index.html` as the entry point for static hosting.
+واجهة إدارة الأسطول والمأموريات والصيانة والتراخيص والمخالفات والتأمينات، مع مساعد GMC.
 
-Source: https://fleetgmc-4lr5m23r.manus.space/fleet.html
+## التشغيل
 
-The files were obtained from the published page linked in the Manus share. Backend source and the original Manus project workspace were not included. External services and Google Sheets connectivity have not been tested here.
+يتطلب Node.js 22.18 أو أحدث.
+
+```sh
+npm start
+```
+
+افتح `http://localhost:3000`. لا توجد حزم npm إضافية مطلوبة.
+
+```sh
+npm test
+```
+
+## الربط
+
+- مسار `/api/fleet` يستخدم تكامل Google Apps Script الموجود في تاريخ المشروع. يمكن تحديد رابط نشر مختلف عبر `FLEET_APPS_SCRIPT_URL`.
+- كود التكامل السابق يشير إلى شيت Fleet Management الذي تمت مشاركته أثناء تطوير المشروع. يلزم التحقق من تسجيل الدخول وقراءة البيانات بعد تشغيل الخادم على الاستضافة.
+- مسار `/api/assistant` يحتاج مزودًا متوافقًا مع Chat Completions. اضبط `ASSISTANT_API_URL` على عنوان المزود الأساسي، و`ASSISTANT_API_KEY` و`ASSISTANT_MODEL` في بيئة التشغيل. يمكنك استخدام `.env.example` كنموذج محلي.
+- لا تضع مفاتيح الخدمات في ملفات المستودع العامة.
+
+## النشر
+
+استعمل استضافة تدعم Node.js أو Docker، واربطها بمستودع GitHub. أمر التشغيل `npm start`، والمنفذ من متغير `PORT`.
+
+```sh
+docker build -t fleetgmc .
+docker run --rm -p 3000:3000 --env-file .env fleetgmc
+```
+
+GitHub Pages يستضيف ملفات ثابتة فقط. مسارات البيانات والمساعد تحتاج خادم Node يعمل بجانب الواجهة.
+
+## الواجهة
+
+القائمة متجاوبة مع الهاتف والتابلت والكمبيوتر. جُرّبت معاينة التخطيط على عروض 320 و390 و430 و768 و1024 و1366 و1920 بكسل. اختبار التخطيط المحلي لم يشمل تسجيل الدخول إلى خدمة Google أو تنفيذ تعديلات على الشيت.
