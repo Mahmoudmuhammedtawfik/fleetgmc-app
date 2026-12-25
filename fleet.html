@@ -516,23 +516,7 @@
   html[data-theme="light"] .crud-field input, html[data-theme="light"] .crud-field select{ background:rgba(255,255,255,.95); }
   html[data-theme="light"] tbody td, html[data-theme="light"] .alert-row{ border-bottom-color:rgba(20,40,20,.09); }
   html[data-theme="light"] .group-tab, html[data-theme="light"] .filter-btn.reset{ background:rgba(20,40,20,.05); }
-  .gmc-assistant-launcher{position:fixed;right:24px;bottom:24px;z-index:1000;width:58px;height:58px;border:1px solid rgba(198,226,30,.7);border-radius:50%;background:linear-gradient(135deg,#c6e21e,#5c7a1c);color:#081006;box-shadow:0 0 28px rgba(198,226,30,.38);font-size:25px;cursor:pointer;transition:transform .2s,box-shadow .2s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-  .gmc-assistant-launcher:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 36px rgba(198,226,30,.58)}
-  .gmc-assistant-window{display:none;position:fixed;right:24px;bottom:94px;z-index:1001;width:min(390px,calc(100vw - 32px));height:min(640px,calc(100vh - 120px));height:min(640px,calc(100dvh - 120px));overflow:hidden;direction:rtl;border:1px solid rgba(198,226,30,.28);border-radius:22px;background:rgba(11,15,11,.97);box-shadow:0 22px 70px rgba(0,0,0,.52),0 0 35px rgba(198,226,30,.12)}
-  .gmc-assistant-window.open{display:flex;flex-direction:column;animation:gmcAssistantIn .2s ease-out}
-  @keyframes gmcAssistantIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
-  .gmc-assistant-head{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,rgba(198,226,30,.12),rgba(198,226,30,.02))}
-  .gmc-assistant-logo{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;background:#c6e21e;color:#111;font-weight:900;font-size:17px}
-  .gmc-assistant-title{flex:1}.gmc-assistant-title strong{display:block;color:#f1f6ee;font-size:14px}.gmc-assistant-title span{display:block;color:#98aa9b;font-size:11px;margin-top:2px}
-  .gmc-assistant-close{border:0;background:transparent;color:#98aa9b;font-size:22px;cursor:pointer}
-  .gmc-assistant-tools{display:flex;gap:6px;padding:9px 14px;border-bottom:1px solid rgba(255,255,255,.06)}
-  .gmc-assistant-chip{border:1px solid rgba(198,226,30,.28);border-radius:999px;background:rgba(198,226,30,.06);color:#d8ebbd;padding:6px 9px;font:inherit;font-size:11px;cursor:pointer}
-  .gmc-assistant-messages{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
-  .gmc-assistant-msg{max-width:88%;padding:10px 12px;border-radius:15px;line-height:1.65;font-size:13px;white-space:pre-wrap}.gmc-assistant-msg.bot{align-self:flex-start;background:#18221a;color:#e8f2e2;border-top-right-radius:4px}.gmc-assistant-msg.user{align-self:flex-end;background:#c6e21e;color:#10170d;border-top-left-radius:4px}.gmc-assistant-sources{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.gmc-assistant-sources a{color:#c6e21e;font-size:10px;text-decoration:none;border-bottom:1px dotted #c6e21e}
-  .gmc-assistant-compose{display:flex;align-items:flex-end;gap:7px;padding:11px;border-top:1px solid rgba(255,255,255,.08)}
-  .gmc-assistant-compose textarea{flex:1;resize:none;min-height:42px;max-height:110px;border:1px solid rgba(255,255,255,.12);border-radius:13px;background:#151b16;color:#f4f7f2;padding:10px;font:inherit;font-size:13px;outline:none}.gmc-assistant-compose textarea:focus{border-color:#c6e21e}
-  .gmc-assistant-icon-btn{width:40px;height:40px;border:1px solid rgba(198,226,30,.3);border-radius:12px;background:transparent;color:#c6e21e;cursor:pointer;font-size:17px}.gmc-assistant-icon-btn.send{background:#c6e21e;color:#111}.gmc-assistant-icon-btn.recording{background:#ff6b6b;color:#fff;border-color:#ff6b6b}
-  @media(max-width:520px){.login-card{padding:32px 20px 26px}.login-card .sub{font-size:13px;margin-bottom:24px}.field input{font-size:16px}.gmc-assistant-launcher{right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom))}.gmc-assistant-window{right:16px;bottom:84px;width:calc(100vw - 32px);max-height:calc(100dvh - 104px)}}
+  @media(max-width:520px){.login-card{padding:32px 20px 26px}.login-card .sub{font-size:13px;margin-bottom:24px}.field input{font-size:16px}}
 </style>
 <meta property="og:type" content="website">
 		<meta property="og:url" content="https://fleetgmc-4lr5m23r.manus.space/fleet.html">
@@ -540,7 +524,7 @@
 		<meta property="og:description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير.">
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="Fleet GMC | إدارة حركة وأسطول المقاولات">
-		<meta name="twitter:description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير."><link rel="manifest" href="/manifest.webmanifest"><style id="fleet-responsive-enhancements">
+		<meta name="twitter:description" content="نظام Fleet GMC لإدارة حركة وأسطول المقاولات: المأموريات، الصيانة، التراخيص، المخالفات، التأمين والتقارير."><link rel="manifest" href="./public/manifest.webmanifest"><style id="fleet-responsive-enhancements">
 /* Responsive enhancements for the Fleet GMC page. */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .seo-page-heading { left: 0; right: auto; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -574,8 +558,6 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .fleet-menu-backdrop:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 49; background: rgba(0,0,0,.42); }
   .fleet-menu-close { display: grid; place-items: center; position: absolute; top: 8px; left: 8px; width: 40px; height: 40px; border: 0; border-radius: 10px; color: var(--text); background: transparent; font-size: 23px; cursor: pointer; }
   body.fleet-menu-open { overflow: hidden; }
-  body.fleet-menu-open .gmc-assistant-launcher,
-  body.fleet-menu-open .gmc-assistant-window { visibility: hidden; }
   .topbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
   .topbar h2 { flex: 1; min-width: 0; overflow-wrap: anywhere; }
   .topbar > div:last-child { flex-wrap: wrap; }
@@ -596,9 +578,6 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .crud-modal-overlay { padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom)); }
   .crud-modal { padding: 18px; }
   .crud-modal-actions { flex-wrap: wrap; }
-  .gmc-assistant-window { right: max(12px, env(safe-area-inset-right)); bottom: max(76px, calc(env(safe-area-inset-bottom) + 66px)); width: calc(100vw - 24px); max-width: 420px; height: min(640px, calc(100vh - 96px)); height: min(640px, calc(100dvh - 96px)); }
-  .gmc-assistant-messages { min-height: 0; overscroll-behavior: contain; }
-  .gmc-assistant-launcher { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); }
 }
 
 @media (pointer: coarse) {
@@ -1017,7 +996,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* =========================================================
    إعدادات الاتصال
    ========================================================= */
-const API_URL = '/api/fleet';
+const API_URL = 'https://script.google.com/macros/s/AKfycbxiucp_OR6ze8_A-LDOvyPWXO_mRJQQ1Dqz0NaukxyG2xlEpxpEWXB3jc9h40r2EMESZw/exec';
 
 const MODULES = [
   { key:'FLEET',       label:'الحركة والمأموريات', totalLabel:'إجمالي المأموريات',        action:'getFleet',       icon: navIcon('road'),   unit:'مأمورية' },
@@ -1165,11 +1144,11 @@ function statusBadge(status){
 
 /* ---------- استدعاء الـ API ---------- */
 async function apiCall(action, extraParams = {}){
-  const url = new URL(API_URL, window.location.origin);
-  url.searchParams.set('action', action);
-  if(session.token) url.searchParams.set('token', session.token);
-  Object.entries(extraParams).forEach(([k,v]) => url.searchParams.set(k, v));
-  const res = await fetch(url.toString());
+  const res = await fetch(API_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify({ action, token: session.token, ...extraParams })
+  });
   const json = await readApiResponse(res);
   if(json && json.success === false && /انتهت الجلسة/.test(json.error || '')){
     if(session.token){ document.getElementById('logoutBtn').click(); showToast('انتهت الجلسة، سجّل دخول تاني'); }
@@ -1185,7 +1164,7 @@ async function apiMutate(action, payload = {}){
   const body = JSON.stringify({ action, token: session.token, ...normalizedPayload });
   const res = await fetch(API_URL, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json;charset=utf-8' },
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body
   });
   const json = await readApiResponse(res);
@@ -3170,61 +3149,9 @@ function drawLine(canvasId, labels, values){
     });
   }catch(e){ console.error('drawLine failed', canvasId, e); }
 }
-const gmcAssistantMarkup = `
-  <button class="gmc-assistant-launcher" id="gmc-assistant-launcher" aria-label="فتح مساعد GMC">✦</button>
-  <section class="gmc-assistant-window" id="gmc-assistant-window" aria-label="مساعد GMC" aria-live="polite">
-    <header class="gmc-assistant-head"><div class="gmc-assistant-logo">G</div><div class="gmc-assistant-title"><strong>مساعد Fleet GMC</strong><span>قطع غيار، أسعار، وفروع داخل مصر</span></div><button class="gmc-assistant-close" id="gmc-assistant-close" aria-label="إغلاق">×</button></header>
-    <div class="gmc-assistant-tools"><button class="gmc-assistant-chip" data-prompt="عاوز أبحث عن قطع غيار وأسعار لسيارة معينة">قطع غيار وأسعار</button><button class="gmc-assistant-chip" data-prompt="عاوز عناوين فروع وتوكيلات داخل مصر">الفروع والتوكيلات</button></div>
-    <div class="gmc-assistant-messages" id="gmc-assistant-messages"></div>
-    <form class="gmc-assistant-compose" id="gmc-assistant-form"><button type="button" class="gmc-assistant-icon-btn" id="gmc-assistant-mic" aria-label="التحدث صوتيًا">🎙</button><textarea id="gmc-assistant-input" rows="1" placeholder="اكتب سؤالك بالعربي أو English..."></textarea><button class="gmc-assistant-icon-btn send" type="submit" aria-label="إرسال">➤</button></form>
-  </section>`;
-document.body.insertAdjacentHTML('beforeend', gmcAssistantMarkup);
-const gmcAssistantWindow = document.getElementById('gmc-assistant-window');
-const gmcAssistantMessages = document.getElementById('gmc-assistant-messages');
-const gmcAssistantInput = document.getElementById('gmc-assistant-input');
-const gmcAssistantLauncher = document.getElementById('gmc-assistant-launcher');
-const gmcAssistantHistory = [];
-function gmcAssistantAddMessage(text, role, sources){
-  const item = document.createElement('div'); item.className = `gmc-assistant-msg ${role}`; item.textContent = text;
-  if(sources && sources.length){ const sourceBox = document.createElement('div'); sourceBox.className='gmc-assistant-sources'; sources.forEach(s => { const a=document.createElement('a'); a.href=s.url; a.target='_blank'; a.rel='noopener'; a.textContent=`المصدر: ${s.name}`; sourceBox.appendChild(a); }); item.appendChild(sourceBox); }
-  gmcAssistantMessages.appendChild(item); gmcAssistantMessages.scrollTop = gmcAssistantMessages.scrollHeight; return item;
-}
-function gmcAssistantOpen(){ gmcAssistantWindow.classList.add('open'); if(!gmcAssistantMessages.children.length) gmcAssistantAddMessage('أهلًا بيك في Fleet GMC. اسألني عن قطع الغيار أو الأسعار أو فروع التوكيلات داخل مصر، وهذكر لك المصدر مع كل إجابة.', 'bot'); }
-gmcAssistantLauncher.addEventListener('click', gmcAssistantOpen);
-document.getElementById('gmc-assistant-close').addEventListener('click', () => gmcAssistantWindow.classList.remove('open'));
-document.querySelectorAll('.gmc-assistant-chip').forEach(button => button.addEventListener('click', () => { gmcAssistantInput.value=button.dataset.prompt || ''; gmcAssistantInput.focus(); }));
-document.getElementById('gmc-assistant-form').addEventListener('submit', async event => {
-  event.preventDefault(); const message = gmcAssistantInput.value.trim(); if(!message) return;
-  gmcAssistantAddMessage(message,'user'); gmcAssistantInput.value=''; gmcAssistantInput.style.height='auto';
-  const historyForRequest = gmcAssistantHistory.slice(-10);
-  const pending = gmcAssistantAddMessage('ثواني أشوف لك الموضوع...', 'bot');
-  try{
-    const response = await fetch('/api/assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,history:historyForRequest})});
-    const result = await response.json(); pending.remove();
-    if(!response.ok || !result.answer) throw new Error(result.error || 'تعذر الرد');
-    gmcAssistantHistory.push({role:'user',content:message},{role:'assistant',content:result.answer});
-    gmcAssistantAddMessage(result.answer,'bot',result.showSources ? result.sources : undefined);
-  }catch(error){ pending.textContent = error.message || 'حصلت مشكلة مؤقتة. جرّب مرة تانية.'; }
-});
-gmcAssistantInput.addEventListener('input', () => { gmcAssistantInput.style.height='auto'; gmcAssistantInput.style.height=Math.min(gmcAssistantInput.scrollHeight,110)+'px'; });
-const gmcSpeech = window.SpeechRecognition || window.webkitSpeechRecognition;
-const gmcMic = document.getElementById('gmc-assistant-mic');
-if(gmcSpeech){ const recognition = new gmcSpeech(); recognition.lang='ar-EG'; recognition.interimResults=false; recognition.onstart=()=>gmcMic.classList.add('recording'); recognition.onend=()=>gmcMic.classList.remove('recording'); recognition.onresult=e=>{gmcAssistantInput.value=e.results[0][0].transcript; gmcAssistantInput.dispatchEvent(new Event('input'));}; gmcMic.addEventListener('click',()=>recognition.start()); } else { gmcMic.disabled=true; gmcMic.title='التحدث الصوتي غير مدعوم في هذا المتصفح'; }
-
 </script>
 
-		<script>
-			window.plausible =
-				window.plausible ||
-				function () {
-					(window.plausible.q = window.plausible.q || []).push(arguments);
-				};
-			plausible('custom-pageview', {
-			  props: {
-    			domain: window.location.host
-  			}
-			})
-		</script><script id="fleet-responsive-behavior">
+		<script id="fleet-responsive-behavior">
 (() => {
   const sidebar = document.getElementById('sidebar');
   const toggle = document.getElementById('menuToggle');
